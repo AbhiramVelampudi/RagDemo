@@ -1,0 +1,38 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# LLM & Embeddings
+openai==1.57.4
+langchain==0.3.14
+langchain-openai==0.2.14
+langchain-community==0.3.14
+langchain-chroma==0.2.0
+
+# Vector Store
+chromadb==0.5.23
+sentence-transformers==3.3.1
+
+# Document Processing
+unstructured[md]==0.16.14
+markdown==3.7
+beautifulsoup4==4.12.3
+python-magic==0.4.27
+python-magic-bin==0.4.14  # Windows support
+chardet==5.2.0
+
+# Caching & Performance
+redis==5.2.1
+aioredis==2.0.1
+httpx==0.28.1
+
+# Search & Ranking
+rank-bm25==0.2.2
+
+# Utils
+tqdm==4.67.1
+numpy==1.26.4
+pandas==2.2.3
+python-multipart==0.0.20
